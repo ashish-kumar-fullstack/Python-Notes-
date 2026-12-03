@@ -14,3 +14,18 @@ Learning Python helps you build software faster and open doors across modern tec
 • Huge library ecosystem: The standard library and Python Package Index (PyPI) offer ready-made tools so you rarely start from scratch.
 • Strong career demand: High global adoption across industries creates wide job opportunities."""
 
+# Writing your First program in Python
+print("Hello, World!")
+
+# Taking input from the user
+name = input("Enter your name: ")
+print("Hello, " + name + "!")
+
+# Comments in python 
+
+# This is a single-line comment
+"""
+This is a multi-line comment
+It can span multiple lines
+"""
+
