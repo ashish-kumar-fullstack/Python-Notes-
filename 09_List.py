@@ -1,6 +1,8 @@
 # initialize a list
 list1 = [1, 2, 3, 4, 5]
-print(list1)
+
+
+
 
 # Accessing elements
 print(list1[0])  # First element
@@ -15,5 +17,20 @@ print(3 in list1)  # Check if 3 is in the list
 print(4 not in list1)  # Check if 4 is not in the list
 print(list1 + [6, 7, 8])  # Concatenation
 print(list1 * 2)  # Repetition
+
+
+
+# nested list
+nested_list = [[1, 2], [3, 4], [5, 6]]
+print(nested_list)
+print(nested_list[0][0])  # Accessing the first element of the first nested list
+print(nested_list[1][1])  # Accessing the second element of the second nested list
+
+for i in range(len(nested_list)):
+    for j in range(len(nested_list[i])):
+        print(nested_list[i][j], end=' ')
+    print()  # for new line after each nested list
+    
+    
 
 
