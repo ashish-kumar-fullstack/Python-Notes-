@@ -12,3 +12,7 @@ print(set1.intersection({3, 4, 5, 6}))
 # Access elements by iterating through the set
 for element in set1:
     print(element)
+    
+#  Set with duplicate elements (duplicate elements are ignored)
+set2 = {1,1,1,2,2,2,3,3,3}
+print(set2)

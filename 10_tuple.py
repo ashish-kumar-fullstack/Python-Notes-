@@ -23,3 +23,5 @@ print(tuple1.count(3))  # Count occurrences of 3
 print(tuple1.index(3))  # Find the index of 3
 print(tuple1[::-1])  # Reversing the tuple
 
+
+
