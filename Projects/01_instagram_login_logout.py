@@ -7,9 +7,18 @@ is_login = False
 name = "Ashish"
 username = "ashishprajaptii"
 folowers = 1783
+password = "ashish123"
 
 def login():
     global is_login
+    pw= input("Enter password: ")
+    if pw == password:
+        print("Login successful.")
+        is_login = True
+    else:
+        print("Login password is incorrect.")
+        is_login = False
+    
     is_login = True
     
 def logout():

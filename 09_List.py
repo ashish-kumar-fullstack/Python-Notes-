@@ -31,6 +31,23 @@ for i in range(len(nested_list)):
         print(nested_list[i][j], end=' ')
     print()  # for new line after each nested list
     
-    
 
+
+students = ["Ashish", "Rahul", "Priya", "Anjali"]
+
+students.append("Rohit")  # Adding an element to the end of the list
+print(students)  # Printing the updated list
+
+students.pop() # Removing the last element from the list
+print(students)  # Printing the updated list
+    
+students.insert(2, "Shivam")  # Inserting an element at a specific index
+print(students)  # Printing the updated list
+    
+students.remove("Priya")  # Removing a specific element
+print(students)  # Printing the updated list
+
+
+students.clear()  # Clearing the list
+print(students)  # Printing the updated list
 
